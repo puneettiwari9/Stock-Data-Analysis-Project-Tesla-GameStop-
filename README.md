@@ -1,5 +1,5 @@
 # Stock-Data-Analysis-Project-Tesla-GameStop-
-Tesla (TSLA) & GameStop (GME)
+
 📌 Project Description
 
 This project performs financial data extraction, analysis, and visualization for:
