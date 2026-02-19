@@ -1,23 +1,28 @@
 # Stock-Data-Analysis-Project-Tesla-GameStop-
- Project Overview
+Tesla (TSLA) & GameStop (GME)
+📌 Project Description
 
-This project focuses on extracting, analyzing, and visualizing stock market data for:
+This project performs financial data extraction, analysis, and visualization for:
 
 Tesla, Inc. (TSLA)
 
 GameStop Corp. (GME)
 
-The project uses Python libraries to:
+Using Python, this notebook collects real-world stock market data and company revenue information, processes it, and visualizes stock performance trends.
 
-Extract historical stock price data
+The goal of this project is to demonstrate practical skills in:
 
-Scrape company revenue data from the web
+Financial data analysis
 
-Clean and process financial datasets
+Web scraping
 
-Visualize stock performance over time
+Data cleaning
 
-Technologies Used
+Data visualization
+
+Working with APIs
+
+🛠 Tech Stack
 
 Python
 
@@ -31,75 +36,96 @@ Requests
 
 BeautifulSoup
 
- Project Tasks
-1️ Extract Tesla Stock Data
+Jupyter Notebook
 
-Used yfinance library
+📊 Project Workflow
+1️⃣ Stock Data Extraction
 
-Retrieved historical stock price data for TSLA
+Used yfinance API
 
-Displayed the first five rows of the dataset
+Retrieved historical stock data
 
-2️ Extract Tesla Revenue Data
+Stored data in Pandas DataFrame
 
-Used web scraping
+Displayed .head() for validation
 
-Extracted revenue data from MacroTrends
+2️⃣ Revenue Data Extraction
 
-Cleaned and structured revenue table
+Used requests + BeautifulSoup
 
-3️ Extract GameStop Stock Data
+Scraped revenue data from MacroTrends
 
-Retrieved historical stock data for GME
+Cleaned unwanted symbols ($, commas)
 
-Stored data in a Pandas DataFrame
+Converted revenue column into numeric format
 
-4️ Extract GameStop Revenue Data
+3️⃣ Data Cleaning
 
-Scraped revenue data
+Removed null values
 
-Cleaned the dataset
+Formatted date columns
 
-Displayed last five rows
+Structured dataset for analysis
 
-5️ Stock Price Visualization
+4️⃣ Data Visualization
 
-Plotted historical stock price trends
+Plotted stock closing prices
 
-Compared stock movement over time
+Visualized historical trends
 
- Key Learning Outcomes
+Compared stock growth over time
 
-Working with financial datasets
+📈 Key Skills Demonstrated
 
-Web scraping using BeautifulSoup
+✔ API Data Extraction
+✔ Web Scraping
+✔ Data Wrangling
+✔ Financial Data Analysis
+✔ Data Visualization
+✔ Real-World Dataset Handling
 
-Data cleaning using Pandas
+📂 Project Structure
+Stock-Data-Analysis/
+│
+├── project.ipynb
+├── README.md
 
-Stock market data visualization
+🚀 How to Run This Project
+Step 1: Clone the Repository
+git clone https://github.com/your-username/your-repository-name.git
 
-Real-world financial data analysis
-
- How to Run the Project
-
-
-Install required libraries:
-
+Step 2: Install Dependencies
 pip install yfinance pandas matplotlib requests beautifulsoup4
 
-
-Open Jupyter Notebook:
-
+Step 3: Run Jupyter Notebook
 jupyter notebook
 
 
-Run project.ipynb
+Open project.ipynb and run all cells.
 
-Project Structure
-Stock-Analysis-Project
- ├── project.ipynb
- ├── README.md
+📌 Learning Outcome
 
-Conclusion
+Through this project, I gained hands-on experience in extracting and analyzing financial market data. It strengthened my understanding of:
 
-This project demonstrates how real-world financial data can be collected, cleaned, and analyzed using Python. It provides hands-on experience with stock market analytics and revenue analysis.
+Python data analysis libraries
+
+Financial dataset handling
+
+Real-world stock market insights
+
+End-to-end data pipeline creation
+
+🔥 Future Improvements
+
+Add interactive visualizations (Plotly)
+
+Perform comparative stock analysis
+
+Add moving averages & technical indicators
+
+Deploy as a web dashboard
+
+📎 Author
+
+Puneet
+Aspiring Data Analyst | Python Enthusiast
